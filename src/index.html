@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Tarefas</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Lista de Tarefas</h1>
+        </header>
+
+        <main>
+            <section class="projetos-section">
+                <h2>Projetos</h2>
+                <div class="projeto-form">
+                    <input type="text" id="novo-projeto" placeholder="Nome do projeto">
+                    <button id="adicionar-projeto">Adicionar Projeto</button>
+                </div>
+                <div id="lista-projetos" class="lista-projetos"></div>
+            </section>
+
+            <section class="tarefas-section">
+                <h2>Tarefas</h2>
+                <div class="filtros">
+                    <select id="filtro-status">
+                        <option value="todas">Todas</option>
+                        <option value="pendentes">Pendentes</option>
+                        <option value="concluidas">Concluídas</option>
+                    </select>
+                    <select id="filtro-prioridade">
+                        <option value="todas">Todas Prioridades</option>
+                        <option value="alta">Alta</option>
+                        <option value="media">Média</option>
+                        <option value="baixa">Baixa</option>
+                    </select>
+                </div>
+
+                <div class="tarefa-form">
+                    <input type="text" id="titulo-tarefa" placeholder="Título da tarefa">
+                    <textarea id="descricao-tarefa" placeholder="Descrição"></textarea>
+                    <input type="date" id="data-vencimento">
+                    <select id="prioridade-tarefa">
+                        <option value="baixa">Baixa</option>
+                        <option value="media">Média</option>
+                        <option value="alta">Alta</option>
+                    </select>
+                    <select id="projeto-tarefa">
+                        <option value="">Sem projeto</option>
+                    </select>
+                    <button id="adicionar-tarefa">Adicionar Tarefa</button>
+                    <button id="cancelar-edicao" style="display: none;">Cancelar</button>
+                </div>
+
+                <div id="lista-tarefas" class="lista-tarefas"></div>
+            </section>
+        </main>
+    </div>
+
+    <script src="js/logger.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/projeto.js"></script>
+    <script src="js/tarefa.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
